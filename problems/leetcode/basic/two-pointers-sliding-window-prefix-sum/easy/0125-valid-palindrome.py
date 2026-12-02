@@ -17,13 +17,26 @@
 
 코드:
   '''
+    class Solution:
+    def isPalindrome(self, s: str) -> bool:
+        alnum_s = ''.join(c.lower() for c in s if c.isalnum() and c.isascii())
+        left = 0
+        right = len(alnum_s)-1
+        while(left<right):
+            if alnum_s[left] == alnum_s[right]:
+                left+=1
+                right-=1
+                continue
+            else:
+                return False
+        return True
   '''
 
 시간 복잡도:
-- 아직 작성하지 않음.
+- O(n)
 
 공간 복잡도:
-- 아직 작성하지 않음.
+- O(n)
 
 상태:
 - 미해결
@@ -33,10 +46,14 @@
 
 재풀이:
   아이디어:
-  -
+  - 처음부터 문자열로 바로 비교도 가능
 
   코드:
     '''
+      class Solution:
+      def isPalindrome(self, s: str) -> bool:
+          s = ''.join(c.lower() for c in s if c.isalnum())
+          return s == s[::-1]
     '''
 
   시간 복잡도:
