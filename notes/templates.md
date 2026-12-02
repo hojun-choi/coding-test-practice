@@ -1,8 +1,8 @@
-# Templates
+# 템플릿
 
 실전에서 자주 꺼내 쓰는 최소 템플릿만 모아둔 페이지입니다.
 
-## Fast Frequency Count
+## 빠른 빈도수 세기
 
 ```python
 freq = {}
@@ -10,7 +10,7 @@ for x in nums:
     freq[x] = freq.get(x, 0) + 1
 ```
 
-## Two Pointers
+## 투 포인터
 
 ```python
 left, right = 0, len(nums) - 1
@@ -21,14 +21,14 @@ while left < right:
         right -= 1
 ```
 
-## Sliding Window
+## 슬라이딩 윈도우
 
 ```python
 left = 0
 for right in range(len(nums)):
-    # add nums[right]
+    # nums[right] 추가
     while need_shrink:
-        # remove nums[left]
+        # nums[left] 제거
         left += 1
 ```
 
@@ -43,7 +43,7 @@ while q:
     node = q.popleft()
 ```
 
-## DFS Recursive
+## DFS (재귀)
 
 ```python
 def dfs(node):
@@ -53,7 +53,7 @@ def dfs(node):
         dfs(nxt)
 ```
 
-## Binary Search
+## 이분 탐색
 
 ```python
 left, right = 0, len(nums) - 1
@@ -61,7 +61,7 @@ while left <= right:
     mid = (left + right) // 2
 ```
 
-## Heap
+## 힙
 
 ```python
 import heapq
@@ -71,7 +71,7 @@ heapq.heappush(heap, value)
 value = heapq.heappop(heap)
 ```
 
-## 1D DP
+## 1차원 DP
 
 ```python
 dp = [0] * (n + 1)
@@ -79,7 +79,7 @@ for i in range(1, n + 1):
     dp[i] = ...
 ```
 
-## Matrix Directions
+## 행렬 방향
 
 ```python
 dirs = [(1, 0), (-1, 0), (0, 1), (0, -1)]

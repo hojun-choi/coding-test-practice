@@ -1,24 +1,24 @@
-# Coding Test Practice
+# 코딩 테스트 연습
 
-This repository is organized for LeetCode `Easy -> Medium` preparation with two main study areas:
+이 저장소는 리트코드 `쉬움 -> 보통` 문제를 주제별로 풀기 위해 정리한 공간입니다.
 
-- `notes/`: concept notes and reusable Python templates
-- `problems/`: problem files for structured practice
+- `notes/`: 개념 정리와 재사용 가능한 파이썬 템플릿
+- `problems/`: 주제별 문제 풀이 파일
 
-## Problem Areas
+## 문제 영역
 
-### `problems/basic`
+### `problems/leetcode`
 
-Core LeetCode practice grouped by topic and difficulty. Each problem file includes a header template with:
+리트코드 핵심 문제를 주제와 난이도로 묶어 둔 곳입니다. 모든 문제 파일은 `번호-이름.py` 형식이며, 파일 상단 헤더 템플릿에 아래 항목이 들어 있습니다.
 
-- problem metadata
-- weekly study plan
-- idea / complexity notes
-- review fields for `Status`, `Mistake`, and `Retry`
+- 문제 정보 (문제명, 난이도, 분류, 링크)
+- 주간 학습 계획
+- 아이디어 / 시간 복잡도 / 공간 복잡도
+- 복습용 `상태`, `실수`, `재풀이` 항목
 
 ### `problems/practical`
 
-Future folders for broader coding-test practice outside the core basic track:
+핵심 트랙 외의 폭넓은 코딩 테스트 연습을 위한 예정 공간입니다.
 
 - `programmers/`
 - `baekjoon/`
@@ -26,52 +26,64 @@ Future folders for broader coding-test practice outside the core basic track:
 
 ### `problems/advanced`
 
-Future folders for deeper topic-specific training:
+더 깊은 주제별 심화 학습을 위한 예정 공간입니다.
 
 - `graph/`
 - `dp/`
 - `string/`
 - `data-structure/`
 
-## Weekly Routine
+## 5일 속성 훑기
 
-- 4 days per week
-- Day 1: concept study + one light example
-- Day 2~4: problem solving
-- Weekly target: 10 problems
+5일 동안 15문제를 빠르게 훑는 계획은 [`roadmap-5day.md`](roadmap-5day.md)를 참고하세요.
 
-Recommended flow:
+- 1일차: 배열 / 해시
+- 2일차: 투 포인터 / 슬라이딩 윈도우
+- 3일차: 이분 탐색
+- 4일차: DFS / BFS
+- 5일차: DP
 
-1. Read the matching note in `notes/`.
-2. Solve the Day 1 concept example to check the pattern.
-3. Work through Day 2~4 target problems.
-4. Update `Status`, `Mistake`, and `Retry` inside each problem file header right after solving.
+각 날짜에는 한글 개념 정리와 함께 풀 문제 파일 경로가 정리되어 있습니다.
 
-## Repository Structure
+## 주간 루틴
+
+- 주 4일 진행
+- 1일차: 개념 학습 + 가벼운 예제 하나
+- 2~4일차: 문제 풀이
+- 주간 목표: 10문제
+
+권장 흐름:
+
+1. `notes/`에서 해당 주제 노트를 읽는다.
+2. 1일차 개념 예제를 풀며 패턴을 확인한다.
+3. 2~4일차 목표 문제를 푼다.
+4. 문제를 푼 직후 각 문제 파일 헤더의 `상태`, `실수`, `재풀이` 항목을 채운다.
+
+## 저장소 구조
 
 ```text
 coding-test-practice/
 ├─ README.md
 ├─ roadmap.md
+├─ roadmap-5day.md
 ├─ notes/
 └─ problems/
-   ├─ basic/
+   ├─ leetcode/
+   │  └─ basic/
    ├─ practical/
    └─ advanced/
 ```
 
-## Review Method
+## 복습 방법
 
-There is no separate review directory in this structure.
+별도의 복습 디렉터리를 두지 않습니다. 복습 기록은 각 문제 파일 헤더에 직접 남깁니다.
 
-Keep review notes directly inside each problem file header:
+- `상태`: `미해결`, `해결`, `힌트`, `실패`
+- `실수`: 무엇이 잘못됐는지
+- `재풀이`: 언제 다시 볼지
 
-- `Status`: `Unsolved`, `Solved`, `Hint`, or `Failed`
-- `Mistake`: what went wrong
-- `Retry`: when to revisit the problem
+## 학습 원칙
 
-## Study Rule
-
-- Do not focus only on accepted answers.
-- Write the pattern choice first, then the implementation.
-- Retry weak problems after a short gap instead of rereading the full solution immediately.
+- 정답을 맞히는 것에만 집중하지 않는다.
+- 구현 전에 어떤 패턴을 선택했는지 먼저 적는다.
+- 약한 문제는 풀이를 곧바로 다시 읽기보다, 간격을 두고 다시 푼다.

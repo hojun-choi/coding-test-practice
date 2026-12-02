@@ -1,17 +1,17 @@
-# BFS / DFS / Graph / Tree
+# BFS / DFS / 그래프 / 트리
 
-## Short Explanation
+## 짧은 설명
 
 DFS는 한 경로를 끝까지 탐색하고, BFS는 가까운 레벨부터 탐색한다. 트리는 보통 부모-자식 구조가 명확하지만 그래프는 방문 처리 없이는 순환에 빠질 수 있다.
 
-## When To Use
+## 언제 쓰는가
 
 - 연결 요소 개수 세기
 - 최단 단계/최소 이동 횟수 구하기
 - 트리 순회와 구조 비교
 - 방향 그래프의 사이클 검사
 
-## Basic Python Template
+## 기본 파이썬 템플릿
 
 ```python
 from collections import deque
@@ -28,7 +28,7 @@ def bfs(start):
             q.append(nxt)
 ```
 
-## Common Mistakes
+## 자주 하는 실수
 
 - 방문 체크 시점을 늦게 잡아 중복 삽입이 발생함
 - 행/열 범위 검사 순서를 잘못 둠

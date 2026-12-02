@@ -1,145 +1,145 @@
-# 8-Week Roadmap
+# 8주 로드맵
 
-## Week 1
+## 1주차
 
-- Topic: Array / String / Hash
-- Day 1 Concept Goal: understand array and string basics, `dict`, `set`, frequency counting, duplicate check, and complement lookup
-- Day 1 Concept Example: Two Sum
-- Day 2~4 Target Problems:
-  - Contains Duplicate
-  - Valid Anagram
-  - Longest Common Prefix
-  - Best Time to Buy and Sell Stock
-  - Group Anagrams
-  - Top K Frequent Elements
-  - Majority Element
-  - Product of Array Except Self
-  - Maximum Subarray
-  - Two Sum retry
-- Retry Target: Two Sum
+- 주제: 배열 / 문자열 / 해시
+- 1일차 개념 목표: 배열과 문자열의 기본, `dict`, `set`, 빈도수 세기, 중복 확인, 상대 값 조회 이해
+- 1일차 개념 예제: 두 수의 합
+- 2~4일차 목표 문제:
+  - 중복 포함
+  - 유효한 애너그램
+  - 가장 긴 공통 접두사
+  - 주식을 사고팔기 가장 좋은 시점
+  - 애너그램 묶기
+  - 가장 자주 등장하는 K개 원소
+  - 과반수 원소
+  - 자기 자신을 제외한 배열의 곱
+  - 최대 부분 배열
+  - 두 수의 합 재풀이
+- 재풀이 대상: 두 수의 합
 
-## Week 2
+## 2주차
 
-- Topic: Two Pointers / Sliding Window / Prefix Sum
-- Day 1 Concept Goal: understand two pointers, sliding window, prefix sum, and left/right movement rules
-- Day 1 Concept Example: Valid Palindrome
-- Day 2~4 Target Problems:
-  - Move Zeroes
-  - Two Sum II - Input Array Is Sorted
-  - Container With Most Water
-  - 3Sum
-  - Longest Substring Without Repeating Characters
-  - Maximum Average Subarray I
-  - Find Pivot Index
-  - Minimum Size Subarray Sum
-  - Subarray Sum Equals K
-  - Valid Palindrome retry
-- Retry Target: Valid Palindrome
+- 주제: 투 포인터 / 슬라이딩 윈도우 / 누적합
+- 1일차 개념 목표: 투 포인터, 슬라이딩 윈도우, 누적합, 왼쪽/오른쪽 포인터 이동 규칙 이해
+- 1일차 개념 예제: 유효한 팰린드롬
+- 2~4일차 목표 문제:
+  - 0 이동
+  - 두 수의 합 II - 정렬된 배열 입력
+  - 가장 많은 물을 담는 용기
+  - 세 수의 합
+  - 중복 없는 가장 긴 부분 문자열
+  - 최대 평균 부분 배열 I
+  - 피벗 인덱스 찾기
+  - 최소 크기 부분 배열 합
+  - 합이 K인 부분 배열
+  - 유효한 팰린드롬 재풀이
+- 재풀이 대상: 유효한 팰린드롬
 
-## Week 3
+## 3주차
 
-- Topic: Stack / Queue / Linked List
-- Day 1 Concept Goal: understand stack, queue, deque, linked list, dummy node, and fast/slow pointer
-- Day 1 Concept Example: Valid Parentheses
-- Day 2~4 Target Problems:
-  - Implement Queue using Stacks
-  - Min Stack
-  - Evaluate Reverse Polish Notation
-  - Daily Temperatures
-  - Reverse Linked List
-  - Merge Two Sorted Lists
-  - Linked List Cycle
-  - Remove Nth Node From End of List
-  - Add Two Numbers
-  - Valid Parentheses retry
-- Retry Target: Valid Parentheses
+- 주제: 스택 / 큐 / 연결 리스트
+- 1일차 개념 목표: 스택, 큐, 덱, 연결 리스트, 더미 노드, 빠른/느린 포인터 이해
+- 1일차 개념 예제: 유효한 괄호
+- 2~4일차 목표 문제:
+  - 스택으로 큐 구현
+  - 최솟값 스택
+  - 역 폴란드 표기법 계산
+  - 일일 기온
+  - 연결 리스트 뒤집기
+  - 두 정렬 리스트 병합
+  - 연결 리스트 사이클
+  - 리스트 끝에서 N번째 노드 제거
+  - 두 수 더하기
+  - 유효한 괄호 재풀이
+- 재풀이 대상: 유효한 괄호
 
-## Week 4
+## 4주차
 
-- Topic: BFS / DFS / Graph / Tree
-- Day 1 Concept Goal: understand DFS recursion, BFS queue, visited set, grid traversal, tree traversal, and adjacency list
-- Day 1 Concept Example: Flood Fill
-- Day 2~4 Target Problems:
-  - Maximum Depth of Binary Tree
-  - Number of Islands
-  - Max Area of Island
-  - Rotting Oranges
-  - Binary Tree Inorder Traversal
-  - Same Tree
-  - Invert Binary Tree
-  - Course Schedule
-  - Clone Graph
-  - Flood Fill retry
-- Retry Target: Flood Fill
+- 주제: BFS / DFS / 그래프 / 트리
+- 1일차 개념 목표: DFS 재귀, BFS 큐, 방문 집합, 격자 탐색, 트리 순회, 인접 리스트 이해
+- 1일차 개념 예제: 플러드 필
+- 2~4일차 목표 문제:
+  - 이진 트리의 최대 깊이
+  - 섬의 개수
+  - 섬의 최대 넓이
+  - 썩는 오렌지
+  - 이진 트리 중위 순회
+  - 같은 트리
+  - 이진 트리 뒤집기
+  - 수강 신청
+  - 그래프 복제
+  - 플러드 필 재풀이
+- 재풀이 대상: 플러드 필
 
-## Week 5
+## 5주차
 
-- Topic: Binary Search / Sorting / Intervals
-- Day 1 Concept Goal: understand binary search, sorted arrays, answer-space binary search, and interval merge
-- Day 1 Concept Example: Binary Search
-- Day 2~4 Target Problems:
-  - Search Insert Position
-  - Search in Rotated Sorted Array
-  - Find Minimum in Rotated Sorted Array
-  - First Bad Version
-  - Find Peak Element
-  - Koko Eating Bananas
-  - Merge Intervals
-  - Insert Interval
-  - Non-overlapping Intervals
-  - Binary Search retry
-- Retry Target: Binary Search
+- 주제: 이분 탐색 / 정렬 / 구간
+- 1일차 개념 목표: 이분 탐색, 정렬된 배열, 정답 공간 이분 탐색, 구간 병합 이해
+- 1일차 개념 예제: 이분 탐색
+- 2~4일차 목표 문제:
+  - 삽입 위치 탐색
+  - 회전 정렬 배열에서 탐색
+  - 회전 정렬 배열의 최솟값 찾기
+  - 첫 번째 나쁜 버전
+  - 피크 원소 찾기
+  - 코코의 바나나 먹기
+  - 구간 병합
+  - 구간 삽입
+  - 겹치지 않는 구간
+  - 이분 탐색 재풀이
+- 재풀이 대상: 이분 탐색
 
-## Week 6
+## 6주차
 
-- Topic: Heap / Greedy
-- Day 1 Concept Goal: understand heap, priority queue, Top K patterns, greedy decisions, and sorting plus greedy
-- Day 1 Concept Example: Last Stone Weight
-- Day 2~4 Target Problems:
-  - Kth Largest Element in an Array
-  - Top K Frequent Elements
-  - K Closest Points to Origin
-  - Assign Cookies
-  - Jump Game
-  - Gas Station
-  - Partition Labels
-  - Task Scheduler
-  - Hand of Straights
-  - Last Stone Weight retry
-- Retry Target: Last Stone Weight
+- 주제: 힙 / 그리디
+- 1일차 개념 목표: 힙, 우선순위 큐, Top K 패턴, 그리디 선택, 정렬 + 그리디 이해
+- 1일차 개념 예제: 마지막 돌의 무게
+- 2~4일차 목표 문제:
+  - 배열에서 K번째 큰 원소
+  - 가장 자주 등장하는 K개 원소
+  - 원점에서 가장 가까운 K개 점
+  - 쿠키 나눠주기
+  - 점프 게임
+  - 주유소
+  - 구간 나누기
+  - 작업 스케줄러
+  - 연속된 카드 묶음
+  - 마지막 돌의 무게 재풀이
+- 재풀이 대상: 마지막 돌의 무게
 
-## Week 7
+## 7주차
 
-- Topic: DP
-- Day 1 Concept Goal: understand DP state, recurrence, base case, memoization, tabulation, 1D DP, and 2D DP
-- Day 1 Concept Example: Climbing Stairs
-- Day 2~4 Target Problems:
-  - Min Cost Climbing Stairs
-  - House Robber
-  - House Robber II
-  - Fibonacci Number
-  - Coin Change
-  - Partition Equal Subset Sum
-  - Longest Increasing Subsequence
-  - Unique Paths
-  - Longest Common Subsequence
-  - Climbing Stairs retry
-- Retry Target: Climbing Stairs
+- 주제: DP
+- 1일차 개념 목표: DP 상태, 점화식, 초기값, 메모이제이션, 타뷸레이션, 1차원 DP, 2차원 DP 이해
+- 1일차 개념 예제: 계단 오르기
+- 2~4일차 목표 문제:
+  - 최소 비용 계단 오르기
+  - 집 도둑
+  - 집 도둑 II
+  - 피보나치 수
+  - 동전 교환
+  - 동일 부분합으로 나누기
+  - 최장 증가 부분 수열
+  - 고유 경로
+  - 최장 공통 부분 수열
+  - 계단 오르기 재풀이
+- 재풀이 대상: 계단 오르기
 
-## Week 8
+## 8주차
 
-- Topic: Matrix / Implementation / Design
-- Day 1 Concept Goal: understand matrix traversal, simulation, in-place update, backtracking, and basic design problems
-- Day 1 Concept Example: Valid Sudoku
-- Day 2~4 Target Problems:
-  - Spiral Matrix
-  - Set Matrix Zeroes
-  - Rotate Image
-  - Word Search
-  - Pacific Atlantic Water Flow
-  - Surrounded Regions
-  - Reorder List
-  - LRU Cache
-  - Design Browser History
-  - Valid Sudoku retry
-- Retry Target: Valid Sudoku
+- 주제: 행렬 / 구현 / 설계
+- 1일차 개념 목표: 행렬 순회, 시뮬레이션, 제자리 갱신, 백트래킹, 기본 설계 문제 이해
+- 1일차 개념 예제: 유효한 스도쿠
+- 2~4일차 목표 문제:
+  - 나선형 행렬
+  - 행렬 0으로 만들기
+  - 이미지 회전
+  - 단어 찾기
+  - 태평양 대서양 물 흐름
+  - 둘러싸인 영역
+  - 리스트 재정렬
+  - LRU 캐시
+  - 브라우저 히스토리 설계
+  - 유효한 스도쿠 재풀이
+- 재풀이 대상: 유효한 스도쿠
