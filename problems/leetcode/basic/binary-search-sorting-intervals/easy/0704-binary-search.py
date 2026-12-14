@@ -17,23 +17,43 @@
 
 코드:
   '''
+    class Solution:
+      def search(self, nums: list[int], target: int) -> int:
+          left = 0
+          right = len(nums) - 1
+
+          while left <= right:
+              mid = (left + right) // 2
+
+              if nums[mid] > target:
+                  right = mid - 1
+              elif nums[mid] < target:
+                  left = mid + 1
+              else:
+                  return mid
+
+          return -1   
   '''
 
 시간 복잡도:
-- 아직 작성하지 않음.
+- O(log n)
 
 공간 복잡도:
-- 아직 작성하지 않음.
+- O(1)
 
 상태:
-- 미해결
+- 해결
 
 실수:
 - 아직 없음.
 
 재풀이:
   아이디어:
-  -
+  	기억할 것
+      <= vs <	마지막 후보를 검사해야 하는가?
+      mid ± 1 vs mid	mid를 정답 후보에서 제거해도 되는가?
+      내림 vs 올림	탐색 범위가 반드시 줄어드는가?
+      return	종료 시 변수가 무엇을 의미하는가?
 
   코드:
     '''

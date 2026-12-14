@@ -16,16 +16,29 @@
 
 코드:
   '''
+    class Solution:
+    def searchInsert(self, nums: list[int], target: int) -> int:
+        left = 0
+        right = len(nums) - 1
+        while(left<=right):
+            ptr = (left+right) // 2
+            if nums[ptr] > target:
+                right = ptr - 1
+            elif nums[ptr] < target:
+                left = ptr + 1
+            else:
+                return ptr
+        return left
   '''
 
 시간 복잡도:
-- 아직 작성하지 않음.
+- O(logn)
 
 공간 복잡도:
-- 아직 작성하지 않음.
+- O(1)
 
 상태:
-- 미해결
+- 해결
 
 실수:
 - 아직 없음.
