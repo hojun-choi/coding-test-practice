@@ -17,13 +17,37 @@
 
 코드:
   '''
+    class Solution:
+      def floodFill(self, image: list[list[int]], sr: int, sc: int, color: int) -> list[list[int]]:
+          row = len(image)
+          col = len(image[0])
+
+          visited = {(sr,sc)}
+          original = image[sr][sc]
+
+          if original == color:
+              return image
+
+          def fld(r,c):
+
+              image[r][c] = color
+              for ir,ic in [(1,0),(-1,0),(0,1),(0,-1)]:
+                  tr = r+ir
+                  tc = c+ic
+                  if tr>=0 and tr<row and tc>=0 and tc<col:
+                      if image[tr][tc] == original and (tr,tc) not in visited:
+                          visited.add((tr,tc))
+                          fld(tr,tc)
+
+          fld(sr,sc)
+          return image
   '''
 
 시간 복잡도:
-- 아직 작성하지 않음.
+- O(M*N)
 
 공간 복잡도:
-- 아직 작성하지 않음.
+- O(M*N)
 
 상태:
 - 미해결
@@ -33,7 +57,7 @@
 
 재풀이:
   아이디어:
-  -
+  - visited를 검사를 할 필요가 없음. 만약 바뀌었다면 image[tr][tc] == original에서 걸러지기 때문.
 
   코드:
     '''
