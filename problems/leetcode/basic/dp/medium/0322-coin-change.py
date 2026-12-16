@@ -12,20 +12,30 @@
   - 금액별 최소 단계 점화식을 사용한다.
 
 아이디어:
-- 아직 작성하지 않음.
+- 미리 최대값으로 채워두고 하나씩 내려감
 
 코드:
   '''
+    class Solution:
+      def coinChange(self, coins: list[int], amount: int) -> int:
+          dp = [amount + 1] * (amount + 1)
+          dp[0] = 0
+          for i in range(1, amount + 1):
+              for c in coins:
+                  if i - c >= 0:
+                      dp[i] = min(dp[i], dp[i - c] + 1)
+          
+          return dp[amount] if dp[amount] != amount + 1 else -1
   '''
 
 시간 복잡도:
-- 아직 작성하지 않음.
+- O(amount*len(coins))
 
 공간 복잡도:
-- 아직 작성하지 않음.
+- O(amount)
 
 상태:
-- 미해결
+- 해결
 
 실수:
 - 아직 없음.
